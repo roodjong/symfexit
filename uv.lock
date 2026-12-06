@@ -229,14 +229,14 @@ wheels = [
 
 [[package]]
 name = "django-tenants"
-version = "4.0.0"
+version = "4.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/01/1c/a4c3f3eeec5e803f8b4ee9994e42b7ffddb2cea0db4d9b3db304336f095f/django_tenants-4.0.0.tar.gz", hash = "sha256:7fab6fb4dbed32cde1d6232075152b899b9574fa575ebc3da5e994a62071a034", size = 180299, upload-time = "2026-10-09T13:19:45.963Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/04/b9/899dd5dcc8a4106d6e8ed2adcde7b89e58b55e8047afd04348bd3ad956ad/django_tenants-4.1.3.tar.gz", hash = "sha256:9a61144f42b42b9e717cd63e5320778a1fa84a89163e2cdadcafa72a9ee3acd5", size = 207187, upload-time = "2026-12-02T11:14:45.12Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0f/e6/7901f88dfb26cb777fb523e6230c3be7778956029c8e89ce329ef148569f/django_tenants-4.0.0-py3-none-any.whl", hash = "sha256:f5422675dd814a7df362c1aab087dadb6f7481275743889295c8eccc2b24bbe3", size = 136327, upload-time = "2026-10-09T13:19:44.408Z" },
+    { url = "https://files.pythonhosted.org/packages/10/90/6891b55403e82b6851765baeef2025349ee1f7c85ca906119ec4ea310f7a/django_tenants-4.1.3-py3-none-any.whl", hash = "sha256:4738d4c3efa06820da9a389f7581323c0c2e381a0ef56a5961a809fde8c7bb34", size = 162529, upload-time = "2026-12-02T11:14:43.811Z" },
 ]
 
 [[package]]
@@ -821,7 +821,7 @@ requires-dist = [
     { name = "django", specifier = "~=6.0" },
     { name = "django-drf-filepond", specifier = ">=0.5.0" },
     { name = "django-tailwind", specifier = "~=4.5" },
-    { name = "django-tenants", specifier = ">=3.14,<4.1" },
+    { name = "django-tenants", specifier = ">=3.14,<4.2" },
     { name = "django-tinymce", specifier = "~=5.0" },
     { name = "djangorestframework", specifier = ">=3.18" },
     { name = "fontawesomefree", specifier = "~=6.2" },
